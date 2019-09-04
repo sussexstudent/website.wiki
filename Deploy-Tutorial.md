@@ -8,6 +8,7 @@ This is to ensure the release revision via git is correct.
      * mls-deploy
      * website
 1. Run `yarn prepack` inside the mls-deploy folder to setup everything
+1. Go to the website directory and create a file named `.s3cfg`, inside that file save the access key and secret key provided by the developers
 
 
 ### DEPLOYMENT STEPS
