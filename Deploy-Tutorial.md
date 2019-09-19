@@ -21,5 +21,7 @@ This is to ensure the release revision via git is correct.
 ### TROUBLESHOOTING
 **1. Log in failed when running the deploy.json file**
 
-Check if your username and password are correct logging in from the Student Union website, avoid using special characters for the username and do not add the _@sussexstudent.com_ at the end of the username (neither on the bash profile file), example: _msldeployeira_
+* Check if your username and password are correct logging in from the Student Union website, avoid using special characters for the username and do not add the _@sussexstudent.com_ at the end of the username (neither on the bash profile file), example: _msldeployeira_
+
+* Try to log out completely from the website if you are logged in with another email account
 
